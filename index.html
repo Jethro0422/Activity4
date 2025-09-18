@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<script>
+  const sections = document.querySelectorAll("section");
+
+  const revealOnScroll = () => {
+    sections.forEach(section => {
+      const rect = section.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        section.classList.add("visible");
+      }
+    });
+  };
+
+  window.addEventListener("scroll", revealOnScroll);
+  window.addEventListener("load", revealOnScroll);
+</script>
+<body>
+  <!-- HEADER -->
+<header>
+  <h1>MY PORTFOLIO</h1>
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+  <nav class="sidebar-nav" id="sidebar-nav">
+    <ul>
+      <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#about"><i class="fas fa-user"></i> About Me</a></li>
+      <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+      <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+      <li><a href="#social"><i class="fas fa-hashtag"></i> Social Media</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+
+
+  <!-- MAIN -->
+  <main class="container">
+    <!-- HOME -->
+    <section id="home">
+      <div class="home-profile">
+        <img src="dj.jpg" alt="My Photo" class="profile-pic">
+        <div class="intro-text">
+          <p>Hello, I'm</p>
+          <h2>Jethro Silvino</h2>
+          <h3>Student / Web Developer (SOON)</h3>
+          
+          
+        </div>
+      </div>
+    </section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>ABOUT ME</h2>
+  <div class="about-content">
+    <div class="about-text">
+      <p>
+        I’m Jethro N. Silvino, a Bachelor of Science in Information Technology student majoring in Service Management at 
+        Batangas State University – Lipa Campus, graduating in 2027. My passion lies in exploring how technology can provide 
+        practical and innovative solutions to everyday challenges. Although I am still laying the foundations of my career, 
+        I see every lesson and project as a valuable step toward achieving my dream of becoming a software developer. 
+        Through this portfolio, I hope to share my academic work, my progress, and my commitment to continuous growth in 
+        the ever-evolving world of technology.</p>
+
+       <p> When I’m not coding, I take time to care for my mental health and recharge. I also enjoy singing, jogging, and exploring ways to grow personally
+      </p>
+    </div>
+  </div>
+
+  <h3 class="hobbies-title">MY HOBBIES</h3>
+  <div class="hobbies-container">
+    <div class="hobby-card">
+      <i class="fas fa-microphone"></i>
+      <h4>Singing</h4>
+      <p>I love singing and performing. Music is my therapy and creative outlet.</p>
+    </div>
+    <div class="hobby-card">
+      <i class="fas fa-basketball-ball"></i>
+      <h4>Basketball</h4>
+      <p>Playing basketball and collecting jerseys, shoes, and cards is my passion.</p>
+    </div>
+    <div class="hobby-card">
+      <i class="fas fa-box-open"></i>
+      <h4>Collecting</h4>
+      <p>I enjoy collecting basketball memorabilia like cards, shoes, and jerseys.</p>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>MY SKILLS</h2>
+      <div class="skills-container">
+        <div class="skill">
+          <i class="fab fa-html5"></i>
+          <h3>HTML</h3>
+          <p>Website structure and content</p>
+        </div>
+        <div class="skill">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS</h3>
+          <p>Styling and responsive layouts</p>
+        </div>
+        <div class="skill">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>Adding interactivity</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>MY PROJECTS</h2>
+      <div class="project-cards">
+        <div class="project-card">
+          <i class="fas fa-pen"></i>
+          <h3>Text Formatting</h3>
+          <p>A basic project showcasing HTML text formatting: headings, bold, italic, etc.</p>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-table"></i>
+          <h3>Table Rows & Columns</h3>
+          <p>An exercise on creating and styling tables with structured data.</p>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Simple Login Page</h3>
+          <p>A responsive login page project designed with HTML & CSS.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section id="social">
+      <h2>MY SOCIAL MEDIA ACCOUNTS</h2>
+      <div class="social-icons">
+        <a href="https://web.facebook.com/jethroxsilvino"><i class="fab fa-facebook"></i><span>Facebook</span></a>
+        <a href="https://www.instagram.com/uneed_jet/"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+        
+        <a href="#"><i class="far fa-envelope"></i><span>Gmail</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<script>
+const menuToggle = document.getElementById('menu-toggle');
+const sidebar = document.getElementById('sidebar-nav');
+
+menuToggle.addEventListener('click', () => {
+    sidebar.classList.toggle('active');
+});
+</script>
